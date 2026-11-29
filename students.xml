@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student>
+    <register_no>20231BCA0101</register_no>
+    <name>Aditi Sharma</name>
+    <course>BCA</course>
+    <semester>5</semester>
+    <email>aditi.sharma@example.com</email>
+    <contact>9876543210</contact>
+  </student>
+  <student>
+    <register_no>20231BCA0115</register_no>
+    <name>Mohammed Faiz</name>
+    <course>BCA</course>
+    <semester>5</semester>
+    <email>faiz.m@example.com</email>
+    <contact>9845012345</contact>
+  </student>
+  <student>
+    <register_no>20231BCA0132</register_no>
+    <name>Sneha Reddy</name>
+    <course>BCA</course>
+    <semester>5</semester>
+    <email>sneha.reddy@example.com</email>
+    <contact>9900112233</contact>
+  </student>
+  <student>
+    <register_no>20231BCA0169</register_no>
+    <name>Razin Abdul Saleem</name>
+    <course>BCA</course>
+    <semester>5</semester>
+    <email>razin.saleem@example.com</email>
+    <contact>9876501234</contact>
+  </student>
+  <student>
+    <register_no>20241BCA0047</register_no>
+    <name>Rahul Nair</name>
+    <course>BCA</course>
+    <semester>4</semester>
+    <email>rahul.nair@example.com</email>
+    <contact>9123400000</contact>
+  </student>
+</students>

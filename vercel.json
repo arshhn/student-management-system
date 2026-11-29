@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.3",
+      "includeFiles": "*.php"
+    }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/index.php?page=index" },
+    { "source": "/students.xml", "destination": "/api/index.php?page=students_xml" },
+    { "source": "/:page.php", "destination": "/api/index.php?page=:page" }
+  ]
+}
