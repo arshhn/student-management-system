@@ -5,9 +5,10 @@
       "includeFiles": "*.php"
     }
   },
-  "rewrites": [
-    { "source": "/", "destination": "/api/index.php?page=index" },
-    { "source": "/students.xml", "destination": "/api/index.php?page=students_xml" },
-    { "source": "/:page.php", "destination": "/api/index.php?page=:page" }
+  "routes": [
+    { "src": "/", "dest": "/api/index.php?page=index" },
+    { "src": "/students\\.xml", "dest": "/api/index.php?page=students_xml" },
+    { "src": "/([A-Za-z_]+)\\.php", "dest": "/api/index.php?page=$1" },
+    { "src": "/(database\\.sql|README\\.md|vercel\\.json)", "status": 404 }
   ]
 }

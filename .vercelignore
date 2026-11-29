@@ -2,3 +2,4 @@ screenshots
 *.docx
 *.pdf
 students.xml
+.env*
